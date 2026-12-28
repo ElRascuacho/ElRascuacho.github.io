@@ -34,6 +34,7 @@
 
         <nav aria-label="Navegación principal">
           <ul class="nav-links">
+            <li><a href="#experiencia">DevOps</a></li>
             <li><a href="#proyectos">Proyectos</a></li>
             <li><a href="#stack">Stack</a></li>
             <li><a href="#sobre-mi">Sobre mí</a></li>
@@ -117,6 +118,7 @@
 
       <div id="mobile-drawer" class="mobile-drawer">
         <ul>
+          <li><a href="#experiencia" class="mobile-nav-link">DevOps</a></li>
           <li><a href="#proyectos" class="mobile-nav-link">Proyectos</a></li>
           <li><a href="#stack" class="mobile-nav-link">Stack</a></li>
           <li><a href="#sobre-mi" class="mobile-nav-link">Sobre mí</a></li>
@@ -129,19 +131,20 @@
       <!-- Hero -->
       <section class="hero">
         <div class="container">
-          <p class="hero-eyebrow">Ingeniería en Software · ULEAM, Ecuador</p>
+          <p class="hero-eyebrow">Ingeniería en Software · DevOps &amp; Cloud · Ecuador</p>
           <h1 class="hero-title">
-            Construyo soluciones web y flujos con IA pensados para funcionar en el mundo real.
+            Desarrollo software, opero infraestructura y llevo productos a producción.
           </h1>
           <p class="hero-lead">
             Soy <strong>Isaac Mateo González Reina</strong> (<code>@ElRascuacho</code>),
-            estudiante de Ingeniería en Software apasionado por el desarrollo web moderno,
-            los sistemas agénticos y los productos digitales claros y útiles.
+            estudiante de Ingeniería en Software en la ULEAM con experiencia práctica en
+            <strong>DevOps</strong>, desarrollo web moderno y flujos con IA —desde servidores
+            VPS autohospedados y nubes públicas hasta publicación en tiendas móviles.
           </p>
 
           <div class="hero-actions">
-            <a href="#proyectos" class="btn btn-primary">
-              Ver proyectos
+            <a href="#experiencia" class="btn btn-primary">
+              Ver enfoque DevOps
               <svg
                 width="16"
                 height="16"
@@ -157,28 +160,113 @@
                 <path d="m12 5 7 7-7 7"></path>
               </svg>
             </a>
-            <a
-              href="https://github.com/ElRascuacho"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-secondary"
-            >
-              GitHub (@ElRascuacho)
+            <a href="#proyectos" class="btn btn-secondary">
+              Explorar proyectos
             </a>
           </div>
 
           <div class="hero-meta">
             <div>
               <p class="meta-label">Enfoque</p>
-              <p class="meta-value">Web Full-Stack &amp; IA Aplicada</p>
+              <p class="meta-value">DevOps, Web &amp; IA Aplicada</p>
             </div>
             <div>
-              <p class="meta-label">Ubicación</p>
-              <p class="meta-value">Ecuador (UTC-5)</p>
+              <p class="meta-label">Infraestructura</p>
+              <p class="meta-value">VPS · AWS · GCP · Cloudflare</p>
             </div>
             <div>
               <p class="meta-label">Formación</p>
               <p class="meta-value">Ing. en Software · ULEAM</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DevOps & Infrastructure -->
+      <section id="experiencia" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="section-kicker">Operación &amp; Despliegue</p>
+              <h2 class="section-title">Experiencia DevOps e Infraestructura</h2>
+            </div>
+          </div>
+
+          <div class="devops-layout">
+            <article class="experience-card reveal">
+              <div>
+                <div class="exp-header">
+                  <span class="exp-role">DevOps</span>
+                </div>
+                <h3 class="exp-company">Macally</h3>
+                <p class="exp-summary">
+                  Participación en la operación y entrega continua de plataformas digitales,
+                  asegurando despliegues ordenados, disponibilidad de servicios y publicación
+                  confiable tanto en entornos web como móviles.
+                </p>
+              </div>
+              <ul class="exp-pillars">
+                <li>Automatización de despliegues y mantenimiento de entornos productivos.</li>
+                <li>Gestión de dominios, seguridad en el borde y servicios en la nube.</li>
+                <li>Coordinación de releases y publicación en tiendas de aplicaciones.</li>
+              </ul>
+            </article>
+
+            <div class="pipeline-panel reveal">
+              <div>
+                <div class="pipeline-header">
+                  <h3 class="pipeline-title">Del código a producción</h3>
+                  <span class="pipeline-hint">Selecciona una etapa</span>
+                </div>
+
+                <div class="pipeline-steps" role="tablist" aria-label="Etapas de infraestructura">
+                  <button
+                    type="button"
+                    class="pipeline-step-btn is-active"
+                    data-stage="vps"
+                    role="tab"
+                    aria-selected="true"
+                  >
+                    <span class="step-num">01</span>
+                    <span class="step-name">VPS &amp; Self-Hosting</span>
+                  </button>
+                  <button
+                    type="button"
+                    class="pipeline-step-btn"
+                    data-stage="cloud"
+                    role="tab"
+                    aria-selected="false"
+                  >
+                    <span class="step-num">02</span>
+                    <span class="step-name">Cloud &amp; Edge</span>
+                  </button>
+                  <button
+                    type="button"
+                    class="pipeline-step-btn"
+                    data-stage="stores"
+                    role="tab"
+                    aria-selected="false"
+                  >
+                    <span class="step-num">03</span>
+                    <span class="step-name">Tiendas Móviles</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="pipeline-detail" role="tabpanel">
+                <p id="pipeline-detail-desc" class="pipeline-detail-desc">
+                  Aprovisionamiento y administración de servidores VPS autohospedados con
+                  Dokploy, despliegue de contenedores, reverse proxy, SSL automático y
+                  monitoreo continuo.
+                </p>
+                <div id="pipeline-tools" class="pipeline-tools">
+                  <span class="pipeline-tool">VPS Autohospedados</span>
+                  <span class="pipeline-tool">Dokploy</span>
+                  <span class="pipeline-tool">Docker</span>
+                  <span class="pipeline-tool">CI/CD</span>
+                  <span class="pipeline-tool">SSL / Reverse Proxy</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -473,17 +561,18 @@
             </div>
 
             <div class="stack-card reveal">
-              <h3>Cloud &amp; Despliegue</h3>
+              <h3>Cloud, DevOps &amp; Releases</h3>
               <p>
-                Entrega continua, hosting estático y servicios en la nube listos para
-                producción.
+                Infraestructura autohospedada, nubes públicas, edge networking y
+                publicación de aplicaciones móviles.
               </p>
               <ul class="stack-list">
-                <li>AWS / CloudFront</li>
-                <li>GitHub Pages</li>
-                <li>Vercel</li>
-                <li>Git &amp; GitHub</li>
-                <li>DevOps</li>
+                <li>VPS / Dokploy</li>
+                <li>Cloudflare</li>
+                <li>AWS</li>
+                <li>Google Cloud</li>
+                <li>Google Play Console</li>
+                <li>App Store Connect</li>
               </ul>
             </div>
           </div>

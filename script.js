@@ -113,7 +113,53 @@
     });
   }
 
-  // 6. Dynamic footer year
+  // 6. Interactive DevOps Delivery Pipeline
+  const pipelineData = {
+    vps: {
+      desc: "Aprovisionamiento y administración de servidores VPS autohospedados con Dokploy, despliegue de contenedores, reverse proxy, SSL automático y monitoreo continuo.",
+      tools: ["VPS Autohospedados", "Dokploy", "Docker", "CI/CD", "SSL / Reverse Proxy"],
+    },
+    cloud: {
+      desc: "Arquitectura y operación en la nube combinando Amazon Web Services y Google Cloud, protegidos y acelerados en el borde con Cloudflare (DNS, caché, túneles y seguridad).",
+      tools: ["Cloudflare", "Amazon Web Services", "Google Cloud", "CloudFront", "DNS & Edge"],
+    },
+    stores: {
+      desc: "Gestión integral de lanzamientos móviles: firma de builds, gestión de certificados, pruebas internas y publicación oficial en Google Play Console y App Store Connect.",
+      tools: ["Google Play Console", "App Store Connect", "Release Management", "TestFlight"],
+    },
+  };
+
+  const pipelineButtons = document.querySelectorAll(".pipeline-step-btn");
+  const pipelineDesc = document.getElementById("pipeline-detail-desc");
+  const pipelineTools = document.getElementById("pipeline-tools");
+
+  pipelineButtons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      const stage = btn.getAttribute("data-stage");
+      const data = pipelineData[stage];
+      if (!data) return;
+
+      pipelineButtons.forEach(function (b) {
+        b.classList.remove("is-active");
+        b.setAttribute("aria-selected", "false");
+      });
+      btn.classList.add("is-active");
+      btn.setAttribute("aria-selected", "true");
+
+      if (pipelineDesc) {
+        pipelineDesc.textContent = data.desc;
+      }
+      if (pipelineTools) {
+        pipelineTools.innerHTML = data.tools
+          .map(function (t) {
+            return '<span class="pipeline-tool">' + t + "</span>";
+          })
+          .join("");
+      }
+    });
+  });
+
+  // 7. Dynamic footer year
   const yearEl = document.getElementById("current-year");
   if (yearEl) {
     yearEl.textContent = String(new Date().getFullYear());
